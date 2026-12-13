@@ -66,3 +66,9 @@ $route['mahasiswa/tambah'] = 'mahasiswa/form';
 $route['mahasiswa/edit/(:num)'] = 'mahasiswa/form/$1';
 $route['mahasiswa/simpan'] = 'mahasiswa/simpan';
 $route['mahasiswa/hapus/(:num)'] = 'mahasiswa/hapus/$1';
+
+$route['login']                 = 'auth/login';
+$route['register']              = 'auth/register';
+$route['logout']                = 'auth/logout';
+$route['forgot-password']       = 'auth/forgot';
+$route['reset-password/(:any)'] = 'auth/reset/$1';
